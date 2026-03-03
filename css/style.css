@@ -1,0 +1,436 @@
+/* ============================= */
+/* RESET */
+/* ============================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================= */
+/* BASE */
+/* ============================= */
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #000;
+  color: #f2f2f2;
+  letter-spacing: 0.4px;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 28px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+
+  background: rgba(15, 15, 15, 0.35);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.logo {
+  font-size: 1.8rem;
+  letter-spacing: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #ddd;
+  margin-left: 50px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.4),
+    rgba(0,0,0,0.85)
+  );
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 5rem;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+}
+
+.hero-content p {
+  margin-top: 20px;
+  opacity: 0.7;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 14px 40px;
+  border: 1px solid white;
+  text-decoration: none;
+  color: white;
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background: white;
+  color: black;
+}
+
+/* ============================= */
+/* INTRO */
+/* ============================= */
+
+.intro {
+  padding: 150px 20%;
+  text-align: center;
+}
+
+.intro h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.intro p {
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+/* ============================= */
+/* ARCHIVE PAGE */
+/* ============================= */
+
+.archive-page {
+  padding: 160px 8% 140px 8%;
+  text-align: center;
+}
+
+.archive-page h1 {
+  font-size: 3.2rem;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.archive-subtitle {
+  opacity: 0.5;
+  margin-bottom: 100px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 60px;
+}
+
+.category-card {
+  height: 340px;
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  overflow: hidden;
+  position: relative;
+}
+
+.category-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.2), rgba(0,0,0,0.7));
+}
+
+.category-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 40px 80px rgba(0,0,0,0.8);
+}
+
+/* ============================= */
+/* CATEGORY PAGE */
+/* ============================= */
+
+.category-hero {
+  padding: 160px 10% 60px 10%;
+  text-align: center;
+}
+
+.category-hero h1 {
+  font-size: 3.4rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.category-hero p {
+  opacity: 0.5;
+}
+
+.fighter-grid {
+  padding: 0 10% 140px 10%;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 60px;
+  justify-items: center;
+}
+
+/* ============================= */
+/* FIGHTER CARDS */
+/* ============================= */
+
+.fighter-card-small {
+  width: 280px;
+  background: linear-gradient(145deg, #141414, #0a0a0a);
+  border-radius: 18px;
+  overflow: hidden;
+  text-decoration: none;
+  color: white;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.05);
+}
+
+.fighter-card-small img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+.fighter-card-info {
+  padding: 24px;
+  text-align: center;
+}
+
+.fighter-card-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.fighter-card-info p {
+  opacity: 0.6;
+  font-size: 0.85rem;
+}
+
+.fighter-card-small:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 35px 80px rgba(0,0,0,0.8);
+}
+
+/* ============================= */
+/* FIGHTER PROFILE */
+/* ============================= */
+
+.fighter-profile {
+  display: flex;
+  min-height: 100vh;
+}
+
+.profile-image {
+  width: 50%;
+  object-fit: cover;
+}
+
+.profile-content {
+  width: 50%;
+  padding: 160px 120px;
+  background: #0b0b0b;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.profile-content h1 {
+  font-size: 3.2rem;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.profile-content em {
+  opacity: 0.5;
+}
+
+.profile-data {
+  margin-top: 50px;
+}
+
+.profile-data p {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+}
+
+.profile-description {
+  margin-top: 50px;
+  line-height: 1.7;
+  opacity: 0.75;
+}
+
+/* ============================= */
+/* CATEGORY BACKGROUNDS */
+/* ============================= */
+
+.amphibians-bg,
+.arthropods-bg,
+.birds-bg,
+.fish-bg,
+.mammals-bg,
+.reptiles-bg {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Background images */
+
+.amphibians-bg {
+  background-image: url("../images/backgrounds/amphibians-bg.png");
+}
+
+.arthropods-bg {
+  background-image: url("../images/backgrounds/arthropods-bg.png");
+}
+
+.birds-bg {
+  background-image: url("../images/backgrounds/birds-bg.png");
+}
+
+.fish-bg {
+  background-image: url("../images/backgrounds/fish-bg.png");
+}
+
+.mammals-bg {
+  background-image: url("../images/backgrounds/mammals-bg.png");
+}
+
+.reptiles-bg {
+  background-image: url("../images/backgrounds/reptiles-bg.png");
+}
+.category-title {
+  position: absolute;
+  bottom: 20px;
+  left: 25px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: rgba(255,255,255,0.85);
+  z-index: 2;
+  text-transform: none;
+}
+
+.category-card {
+  display: flex;
+  align-items: flex-end;
+}
+/* ============================= */
+/* ARCHIVE GLOBAL BACKGROUND */
+/* ============================= */
+
+.archive-bg {
+  background-image: url("../images/hero/hero-home.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+
+.archive-bg::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.75),
+    rgba(0,0,0,0.92)
+  );
+  z-index: -1;
+}
+/* ============================= */
+/* MOBILE OPTIMIZATION */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+  .main-header {
+    padding: 18px 25px;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+  }
+
+  .archive-page,
+  .category-hero,
+  .fighter-grid {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+    letter-spacing: 4px;
+  }
+
+  .category-card {
+    height: 260px;
+  }
+
+  .fighter-card-small {
+    width: 100%;
+  }
+
+}
